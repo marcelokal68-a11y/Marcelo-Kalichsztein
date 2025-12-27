@@ -1,0 +1,60 @@
+barcode,nome_comercial,marca,tipo,categoria,ingredients_text,ingredients_tags,ativo,aprovado_admin
+7891234567890,Whey Protein Isolado,Growth,supplement,proteinas,"Proteína isolada do soro do leite, lecitina de soja, edulcorantes (sucralose, acessulfame-K)","[""whey_protein"",""soy_lecithin"",""sucralose""]",TRUE,TRUE
+7891234567891,Creatina Monohidratada 300g,Integralmedica,supplement,performance,"Creatina monohidratada pura","[""creatine_monohydrate""]",TRUE,TRUE
+7891234567892,Cafeína 210mg,Soldier,supplement,estimulantes,"Cafeína anidra 210mg por cápsula","[""caffeine""]",TRUE,TRUE
+7891234567893,Omega 3 1000mg,Vitafor,supplement,saude_geral,"Óleo de peixe concentrado (EPA 180mg, DHA 120mg)","[""omega_3"",""fish_oil"",""epa"",""dha""]",TRUE,TRUE
+7891234567894,Multivitamínico Centrum,Centrum,supplement,vitaminas,"Vitaminas A, C, D, E, B1, B2, B6, B12, ácido fólico, biotina, cálcio, ferro, zinco, selênio","[""vitamin_a"",""vitamin_c"",""vitamin_d"",""vitamin_e"",""vitamin_b_complex"",""folic_acid"",""biotin"",""calcium"",""iron"",""zinc"",""selenium""]",TRUE,TRUE
+7891234567895,Pré-Treino Horus 300g,Max Titanium,supplement,pre_treino,"Cafeína 210mg, beta-alanina 2g, citrulina malato 6g, taurina 1g, vitamina B6, niacina","[""caffeine"",""beta_alanine"",""citrulline"",""taurine"",""vitamin_b6"",""niacin""]",TRUE,TRUE
+7891234567896,BCAA 2:1:1 120 caps,Probiotica,supplement,aminoacidos,"L-leucina, L-isoleucina, L-valina (proporção 2:1:1)","[""leucine"",""isoleucine"",""valine"",""bcaa""]",TRUE,TRUE
+7891234567897,Melatonina 3mg,Natrol,supplement,sono,"Melatonina 3mg por comprimido","[""melatonin""]",TRUE,TRUE
+7891234567898,Vitamina D3 2000UI,Essential,supplement,vitaminas,"Colecalciferol (Vitamina D3) 2000UI","[""vitamin_d3"",""cholecalciferol""]",TRUE,TRUE
+7891234567899,Magnésio Quelato 500mg,Unilife,supplement,minerais,"Magnésio bisglicinato quelato 500mg (equivalente 100mg magnésio elementar)","[""magnesium_bisglycinate"",""magnesium""]",TRUE,TRUE
+7891234567900,ZMA 90 caps,Probiotica,supplement,minerais,"Zinco 30mg, magnésio 450mg, vitamina B6 10mg","[""zinc"",""magnesium"",""vitamin_b6""]",TRUE,TRUE
+7891234567901,Whey Concentrado 900g,Integralmédica,supplement,proteinas,"Proteína concentrada do soro do leite, cacau, lecitina de soja, sucralose","[""whey_protein"",""cocoa"",""soy_lecithin"",""sucralose""]",TRUE,TRUE
+7891234567902,Glutamina 300g,Growth,supplement,aminoacidos,"L-Glutamina pura","[""glutamine""]",TRUE,TRUE
+7891234567903,Vitamina C 1000mg,Sundown,supplement,vitaminas,"Ácido ascórbico 1000mg","[""vitamin_c"",""ascorbic_acid""]",TRUE,TRUE
+7891234567904,Termogênico Black Viper,Dragon Pharma,supplement,termogenicos,"Cafeína 420mg, sinefrina, teobromina, niacina, tirosina","[""caffeine"",""synephrine"",""theobromine"",""niacin"",""tyrosine""]",TRUE,TRUE
+7891234567905,Colageno Hidrolisado,Sanavita,supplement,saude_geral,"Colágeno hidrolisado tipo I e III","[""collagen_hydrolysate""]",TRUE,TRUE
+7891234567906,Ashwagandha 500mg,Now Foods,supplement,adaptogenos,"Extrato de Ashwagandha (Withania somnifera) 500mg padronizado 5% withanolides","[""ashwagandha"",""adaptogen""]",TRUE,TRUE
+7891234567907,Vitamina B12 Metilcobalamina,Essential,supplement,vitaminas,"Metilcobalamina 1000mcg","[""vitamin_b12"",""methylcobalamin""]",TRUE,TRUE
+7891234567908,Ferro Quelato 14mg,Unilife,supplement,minerais,"Ferro bisglicinato quelato 14mg","[""iron"",""iron_bisglycinate""]",TRUE,TRUE
+7891234567909,Cálcio + D3,Caltrate,supplement,minerais,"Carbonato de cálcio 600mg, vitamina D3 400UI","[""calcium"",""calcium_carbonate"",""vitamin_d3""]",TRUE,TRUE
+7891234567910,Ginkgo Biloba 120mg,Herbarium,supplement,fitoterapicos,"Extrato seco de Ginkgo biloba 120mg (24% flavonoides)","[""ginkgo_biloba"",""flavonoids""]",TRUE,TRUE
+7891234567911,Cafeína + Taurina 60 caps,Max Titanium,supplement,estimulantes,"Cafeína 420mg, taurina 1000mg por dose","[""caffeine"",""taurine""]",TRUE,TRUE
+7891234567912,Tribulus Terrestris 500mg,IntegralMédica,supplement,testosterona,"Extrato de Tribulus terrestris 500mg (40% saponinas)","[""tribulus_terrestris"",""saponins""]",TRUE,TRUE
+7891234567913,L-Carnitina 2000mg,Atlhetica,supplement,queimadores,"L-Carnitina líquida 2000mg por dose","[""l_carnitine""]",TRUE,TRUE
+7891234567914,Albumina 500g,Naturovos,supplement,proteinas,"Albumina (proteína da clara do ovo) desidratada","[""egg_albumin"",""egg_protein""]",TRUE,TRUE
+7891234567915,Caseína Micelar 900g,Probiotica,supplement,proteinas,"Caseína micelar, cacau, lecitina de soja, sucralose","[""micellar_casein"",""cocoa"",""soy_lecithin"",""sucralose""]",TRUE,TRUE
+7891234567916,Erva de São João 300mg,Herbarium,supplement,fitoterapicos,"Extrato seco de Hypericum perforatum 300mg (0.3% hipericina)","[""st_johns_wort"",""hypericum"",""hypericin""]",TRUE,TRUE
+7891234567917,Valeriana 500mg,Herbarium,supplement,sono,"Extrato seco de Valeriana officinalis 500mg","[""valerian"",""valerian_root""]",TRUE,TRUE
+7891234567918,Cloreto de Magnésio PA,Meissen,supplement,minerais,"Cloreto de magnésio PA (puro) - 33g magnésio elementar por 100g","[""magnesium_chloride"",""magnesium""]",TRUE,TRUE
+7891234567919,Vitamina K2 MK-7 100mcg,Essential,supplement,vitaminas,"Menaquinona-7 (Vitamina K2) 100mcg","[""vitamin_k2"",""menaquinone""]",TRUE,TRUE
+7891234567920,Probiótico 10 bilhões UFC,Vitafor,supplement,probioticos,"Lactobacillus acidophilus, Bifidobacterium lactis, 10 bilhões UFC","[""probiotics"",""lactobacillus"",""bifidobacterium""]",TRUE,TRUE
+,Proteína de Ervilha Vegana,Nutrify,supplement,proteinas,"Proteína isolada de ervilha, cacau, estévia","[""pea_protein"",""cocoa"",""stevia""]",TRUE,TRUE
+,Maltodextrina 1kg,NewNutrition,supplement,carboidratos,"Maltodextrina pura","[""maltodextrin"",""carbohydrate""]",TRUE,TRUE
+,Dextrose 1kg,NewNutrition,supplement,carboidratos,"Dextrose (glicose) pura","[""dextrose"",""glucose"",""carbohydrate""]",TRUE,TRUE
+,Palatinose 1kg,Vitafor,supplement,carboidratos,"Isomaltulose (Palatinose) - carboidrato de baixo índice glicêmico","[""palatinose"",""isomaltulose"",""carbohydrate""]",TRUE,TRUE
+,Whey Protein Vegano Mix,Growth,supplement,proteinas,"Proteína de ervilha, arroz e soja - blend vegetal","[""pea_protein"",""rice_protein"",""soy_protein""]",TRUE,TRUE
+,Beta-Alanina 120 caps,Integralmedica,supplement,performance,"Beta-alanina pura 1.6g por dose","[""beta_alanine""]",TRUE,TRUE
+,Citrulina Malato 150g,Max Titanium,supplement,performance,"L-Citrulina malato 2:1","[""citrulline"",""citrulline_malate""]",TRUE,TRUE
+,Arginina 120 caps,Probiotica,supplement,performance,"L-Arginina 1000mg por cápsula","[""arginine"",""l_arginine""]",TRUE,TRUE
+,Triptofano 500mg,Essential,supplement,sono,"L-Triptofano 500mg","[""tryptophan"",""l_tryptophan""]",TRUE,TRUE
+,5-HTP 50mg,Now Foods,supplement,sono,"5-Hidroxitriptofano 50mg (extraído de Griffonia simplicifolia)","[""5_htp"",""hydroxytryptophan""]",TRUE,TRUE
+,Vitamina E 400UI,Sundown,supplement,vitaminas,"D-alfa tocoferol (Vitamina E natural) 400UI","[""vitamin_e"",""tocopherol""]",TRUE,TRUE
+,Biotina 5mg,Essential,supplement,vitaminas,"Biotina (Vitamina B7) 5000mcg","[""biotin"",""vitamin_b7""]",TRUE,TRUE
+,Ácido Fólico 400mcg,Essential,supplement,vitaminas,"Ácido fólico (Vitamina B9) 400mcg","[""folic_acid"",""vitamin_b9""]",TRUE,TRUE
+,Selênio 200mcg,Vitafor,supplement,minerais,"Selenometionina 200mcg","[""selenium"",""selenomethionine""]",TRUE,TRUE
+,Zinco Quelato 30mg,Unilife,supplement,minerais,"Zinco bisglicinato quelato 30mg","[""zinc"",""zinc_bisglycinate""]",TRUE,TRUE
+,Iodo 150mcg,Essential,supplement,minerais,"Iodeto de potássio 150mcg","[""iodine"",""potassium_iodide""]",TRUE,TRUE
+,Curcuma Longa 500mg,Herbarium,supplement,fitoterapicos,"Extrato de Curcuma longa (açafrão) 500mg padronizado 95% curcuminoides","[""turmeric"",""curcumin"",""curcuminoids""]",TRUE,TRUE
+,Óleo de Coco MCT,Copra,supplement,saude_geral,"Triglicerídeos de cadeia média (MCT) de óleo de coco","[""mct_oil"",""coconut_oil""]",TRUE,TRUE
+,Spirulina 500mg,Unilife,supplement,superalimentos,"Spirulina platensis em pó 500mg","[""spirulina"",""algae""]",TRUE,TRUE
+,Chlorella 500mg,Unilife,supplement,superalimentos,"Chlorella pyrenoidosa em pó 500mg","[""chlorella"",""algae""]",TRUE,TRUE
+,Maca Peruana 500mg,Herbarium,supplement,adaptogenos,"Extrato de Lepidium meyenii (Maca) 500mg","[""maca"",""maca_peruana"",""adaptogen""]",TRUE,TRUE
+,Rhodiola Rosea 250mg,Now Foods,supplement,adaptogenos,"Extrato de Rhodiola rosea 250mg (3% rosavinas, 1% salidrosídeos)","[""rhodiola"",""adaptogen""]",TRUE,TRUE
+,Coenzima Q10 100mg,Vitafor,supplement,antioxidantes,"Ubiquinona (CoQ10) 100mg","[""coq10"",""ubiquinone"",""antioxidant""]",TRUE,TRUE
+,Resveratrol 200mg,Essential,supplement,antioxidantes,"Trans-resveratrol 200mg (de Polygonum cuspidatum)","[""resveratrol"",""antioxidant""]",TRUE,TRUE
+,Ácido Alfa Lipóico 300mg,Now Foods,supplement,antioxidantes,"Ácido alfa-lipóico 300mg","[""alpha_lipoic_acid"",""ala"",""antioxidant""]",TRUE,TRUE
+,Glucosamina + Condroitina,Vitafor,supplement,articulacoes,"Sulfato de glucosamina 1500mg, sulfato de condroitina 1200mg","[""glucosamine"",""chondroitin"",""joint_support""]",TRUE,TRUE
+,MSM 1000mg,Now Foods,supplement,articulacoes,"Metilsulfonilmetano (MSM) 1000mg","[""msm"",""methylsulfonylmethane""]",TRUE,TRUE
+,Silício Orgânico 300mg,Unilife,supplement,minerais,"Silício orgânico (de bambu) 300mg","[""silicon"",""bamboo_extract""]",TRUE,TRUE
